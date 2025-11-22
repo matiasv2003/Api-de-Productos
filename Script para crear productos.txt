@@ -1,0 +1,40 @@
+INSERT INTO producto (nombre, descripcion, precio) VALUES
+('Teclado Mecánico RGB HyperX Alloy',
+'Teclado gamer con switches mecánicos y retroiluminación RGB personalizable.',
+89990),
+
+('Mouse Gamer Logitech G502 HERO',
+'Mouse de alto rendimiento con sensor HERO 25K y pesos ajustables.',
+59990),
+
+('Auriculares Gamer Razer BlackShark V2',
+'Audífonos profesionales con sonido THX Spatial Audio y micrófono removible.',
+74990),
+
+('Silla Gamer Cougar Armor One',
+'Silla ergonómica con soporte lumbar, ajustable y diseño premium.',
+189990),
+
+('Monitor Gamer ASUS 27 165Hz',
+'Monitor IPS de 27 pulgadas con 1ms de respuesta y 165Hz de tasa de refresco.',
+259990),
+
+('Tarjeta Gráfica NVIDIA RTX 4060 Ti',
+'GPU de nueva generación ideal para gaming 1080p y 1440p.',
+429990),
+
+('CPU Ryzen 5 5600X',
+'Procesador de 6 núcleos y 12 hilos con rendimiento excelente en juegos.',
+199990),
+
+('Mousepad Gamer XXL RGB',
+'Mousepad extra grande con iluminación RGB en los bordes.',
+19990),
+
+('Control Xbox Series X',
+'Control inalámbrico compatible con PC y Xbox, ergonomía mejorada.',
+64990),
+
+('Micrófono HyperX QuadCast S',
+'Micrófono USB con iluminación RGB y calidad profesional para streaming.',
+129990);
